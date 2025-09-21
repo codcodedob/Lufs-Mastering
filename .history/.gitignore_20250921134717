@@ -1,0 +1,9 @@
+# dependencies
+node_modules
+# build output
+.next
+out
+dist
+# misc
+.DS_Store
+.env
